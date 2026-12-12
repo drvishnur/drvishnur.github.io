@@ -23,7 +23,7 @@ repository               : "drvishnur/drvishnur.github.io"
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
-  avatar           : "profile.png"
+  avatar           : "vishnu-linkedin.jpeg"
   name             : "Vishnu Ravindran"
   pronouns         : # example: "she/her"  
   bio              : "Fluid Mechanics | Turbulence | Atmospheric Dynamics"
