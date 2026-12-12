@@ -12,9 +12,36 @@ var $vlinks_persist_tail = $vlinks.children("*.persist.tail");
 var $hlinks = $('#site-nav .hidden-links');
 
 var breaks = [];
-
 function updateNav() {
 
+  // Multi-row navigation on desktop
+  if (window.innerWidth >= 1024) {
+
+    // Restore all hidden navigation items
+    $hlinks.children().insertBefore($vlinks_persist_tail);
+
+    breaks = [];
+
+    // Hide the hamburger menu
+    $btn.addClass('hidden');
+    $btn.removeClass('close');
+    $btn.attr('count', 0);
+    $hlinks.addClass('hidden');
+
+    // Adjust body and sidebar padding
+    var mastheadHeight = $('.masthead').height();
+    $('body').css('padding-top', mastheadHeight + 'px');
+
+    if ($(".author__urls-wrapper button").is(":visible")) {
+      $(".sidebar").css("padding-top", "");
+    } else {
+      $(".sidebar").css("padding-top", mastheadHeight + "px");
+    }
+
+    return;
+  }
+
+  // Original navigation behaviour on smaller screens
   var availableSpace = $btn.hasClass('hidden') ? $nav.width() : $nav.width() - $btn.width() - 30;
 
   // The visible list is overflowing the nav
@@ -74,9 +101,11 @@ function updateNav() {
 $(window).on('resize', function () {
   updateNav();
 });
-screen.orientation.addEventListener("change", function () {
-  updateNav();
-});
+if (screen.orientation && screen.orientation.addEventListener) {
+  screen.orientation.addEventListener("change", function () {
+    updateNav();
+  });
+}
 
 $btn.on('click', function () {
   $hlinks.toggleClass('hidden');
