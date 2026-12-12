@@ -19,7 +19,7 @@ SRM University-AP
 | Course | Level | Credits | Category |
 |---|---|---|---|
 | Introduction to Atmospheric Dynamics and Weather Systems | UG | 3 | Open elective |
-| Advanced Fluid Mechanics | PG | 4 | Core |
+| Advanced Fluid Dynamics | PG | 4 | Core |
 
 ### January–May 2026
 
