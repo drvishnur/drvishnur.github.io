@@ -1,29 +1,19 @@
-# Main navigation menu
-
 main:
   - title: "Home"
     url: /
-
   - title: "Research"
     url: /research/
-
   - title: "Publications"
     url: /publications/
-
   - title: "Teaching"
-    url: /teaching/  
-
+    url: /teaching/
   - title: "Conferences"
     url: /talks/
-
   - title: "Activities"
     url: /activities/
-
   - title: "Research Group"
     url: /research-group/
-
   - title: "Opportunities"
     url: /opportunities/
-
   - title: "Contact"
     url: /contact/
