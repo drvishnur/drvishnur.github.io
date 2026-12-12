@@ -21,8 +21,7 @@ redirect_from:
 <p style="text-align:center; font-size:0.8em;">
   Movies of flow topology and plumes in convection-dominated
   (left two) and rotation-dominated regimes (right two).
-  Refer to [1] and [3] in
-  <a href="/publications/">Publications</a>.
+  Refer to <a href="/publications/">Publications</a>.
 </p>
 
 <hr>
