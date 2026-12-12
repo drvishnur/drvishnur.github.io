@@ -1,6 +1,6 @@
 ---
 permalink: /activities/
-title: "Activities"
+title: "Scientific Outreach"
 author_profile: true
 ---
 
