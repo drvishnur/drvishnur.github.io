@@ -6,7 +6,26 @@ redirect_from:
   - /about/
   - /about.html
 ---
+<div style="display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 4px; align-items: center;">
 
+  <img src="https://vishnuravindran.wordpress.com/wp-content/uploads/2021/10/ra2e6re3000_slic_7fps.gif" alt="Flow topology in convection-dominated regime" style="width:100%;">
+
+  <img src="https://vishnuravindran.wordpress.com/wp-content/uploads/2021/10/ra2e6re3000_vbb_sl_7fps.gif" alt="Thermal plumes in convection-dominated regime" style="width:100%;">
+
+  <img src="https://vishnuravindran.wordpress.com/wp-content/uploads/2021/10/ra2e7re1000_slic_7fps.gif" alt="Flow topology in rotation-dominated regime" style="width:100%;">
+
+  <img src="https://vishnuravindran.wordpress.com/wp-content/uploads/2021/10/ra2e7re1000_vbb_sl_7fps.gif" alt="Thermal plumes in rotation-dominated regime" style="width:100%;">
+
+</div>
+
+<p style="text-align:center; font-size:0.8em;">
+  Movies of flow topology and plumes in convection-dominated
+  (left two) and rotation-dominated regimes (right two).
+  Refer to [1] and [3] in
+  <a href="/publications/">Publications</a>.
+</p>
+
+<hr>
 Hi, my name is Vishnu. Thanks for visiting my website. I welcome you!
 
 Currently, I am a faculty member at Mechanical Engineering, SRM University-AP, India. I am interested in atmospheric flows, turbulence and improving weather forecasting, using both simulations and tabletop experiments.
